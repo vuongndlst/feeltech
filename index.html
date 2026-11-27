@@ -190,6 +190,31 @@ nav.solid{background:rgba(11,31,61,.86);backdrop-filter:blur(14px);box-shadow:0 
 .tl .s{font-size:12.5px;opacity:.9;margin-top:auto;padding-top:8px;font-weight:600}
 .planf{color:var(--muted);font-size:14px;margin-top:12px}
 @media (max-width:760px){.tl{flex-direction:column}.tl>div{flex:none!important}}
+.roles{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:18px;box-shadow:0 6px 30px -18px rgba(11,31,61,.25)}
+.rcards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.rcard{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;border-radius:18px;padding:14px;background:color-mix(in srgb,var(--rc) 9%,#fff);border:1px solid color-mix(in srgb,var(--rc) 30%,#fff)}
+.rcard em,.rh em{font-style:normal;grid-row:span 2;width:46px;height:46px;border-radius:50%;background:var(--rc);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+.rcard b{font-size:17px;color:var(--rc);filter:brightness(.8)}.rcard span{font-size:14px;color:var(--muted)}
+.rmwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rm{display:grid;grid-template-columns:170px repeat(5,minmax(130px,1fr));gap:6px;min-width:860px}
+.rm .corner{font-size:12px;font-weight:700;color:var(--muted);display:flex;align-items:flex-end;padding:0 4px 6px;letter-spacing:.04em;text-transform:uppercase}
+.rm .ah{border-radius:12px;color:#fff;padding:8px 11px;font-size:13px;line-height:1.25}.rm .ah b{font-size:16px}
+.rm .ah i{display:block;font-style:normal;font-weight:700;font-size:13px;opacity:.95}
+.rm .rh{display:flex;align-items:center;gap:9px;border-radius:12px;padding:6px 8px;background:color-mix(in srgb,var(--rc) 9%,#fff)}
+.rm .rh em{width:34px;height:34px;font-size:12px;flex:none}.rm .rh b{font-size:14.5px;line-height:1.15}
+.rm .cell{font-size:13.5px;line-height:1.3;border-radius:10px;padding:8px 10px;background:color-mix(in srgb,var(--rc) 8%,#fff);border-left:4px solid var(--rc)}
+.rm .cell small{display:none}
+.planf b{color:var(--ink)}
+@media (max-width:860px){.rcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.rcards{grid-template-columns:1fr}}
+#sim3d{position:relative;height:400px;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 30% 15%,#1d4c8a,#081a36 72%);touch-action:pan-y;user-select:none}
+#sim3d canvas{width:100%;height:100%;display:block}
+@media (max-width:600px){#sim3d .hint{font-size:11px}}
+#sim3d .hint{position:absolute;left:12px;bottom:12px;color:#cfe0f5;font-size:12.5px;background:rgba(0,0,0,.35);padding:6px 11px;border-radius:10px;pointer-events:none;max-width:calc(100% - 24px)}
+#closeup{position:absolute;right:12px;top:12px}
+.rng{display:flex;align-items:center;gap:14px;margin-top:14px;color:#a9bbd6;font-size:14px;font-weight:600}
+.rng input{flex:1;accent-color:#f5a524;height:28px}
+@media (max-width:600px){#sim3d{height:320px}}
 /* STEM */
 .stem{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
 @media (max-width:900px){.stem{grid-template-columns:repeat(2,1fr)}}
@@ -291,7 +316,7 @@ footer a{color:var(--sky)}
       <span class="pill">Cuộc thi “Thiết kế ứng dụng bài giảng STEM” · <b>Lần 6 · 2026</b></span>
       <h1>Feel<span>Tech</span></h1>
       <p class="sub">Học sinh khối 8 làm thiết bị cảnh báo vật cản cho người khiếm thị.</p>
-      <p class="sub2">Bài học STEM 2 tiết (90 phút) tại lớp, môn KHTN 8 và Tin học 8. Qua 5 hoạt động, học sinh đi trọn 6 bước của quy trình thiết kế kĩ thuật, từ hiểu nhu cầu người dùng tới nguyên mẫu chạy được.</p>
+      <p class="sub2">Bài học STEM 2 tiết (90 phút) tại lớp cho khối 8, vận dụng KHTN (sóng âm: KHTN 7; mạch điện: KHTN 8) và Tin học 8. Qua 5 hoạt động, học sinh đi trọn 6 bước của quy trình thiết kế kĩ thuật, từ hiểu nhu cầu người dùng tới nguyên mẫu chạy được.</p>
       <div class="btns">
         <a class="btn primary" href="#video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video 2 phút</a>
         <a class="btn ghost" href="#thu-cam-bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="12" r="2.5"/><path d="M12 7a7 7 0 0 1 0 10M16 4a11 11 0 0 1 0 16"/></svg>Thử cảm biến</a>
@@ -329,7 +354,7 @@ footer a{color:var(--sky)}
 <section class="dark" id="nguyen-li"><div class="wrap">
   <span class="eyebrow">02 · Nguyên lí hoạt động</span>
   <h2>Phát sóng, đo thời gian dội về, <em>tính ra khoảng cách</em>.</h2>
-  <p class="lead">Năm linh kiện rẻ, dễ mua. Kiến thức sóng âm và phản xạ âm trong KHTN 8 trở thành một thiết bị chạy được.</p>
+  <p class="lead">Năm linh kiện rẻ, dễ mua. Kiến thức sóng âm và phản xạ âm học ở KHTN 7 trở thành một thiết bị chạy được.</p>
   <div class="flow">
     <div class="node rv"><small>ĐẦU VÀO</small><h4>Cảm biến siêu âm HC-SR04</h4><p>Phát sóng siêu âm 40 kHz và thu sóng phản xạ.</p></div>
     <div class="arrow">→</div>
@@ -340,10 +365,12 @@ footer a{color:var(--sky)}
 
   <div class="sim rv" id="thu-cam-bien">
     <div class="simhead">
-      <div><h3>Thử cảm biến</h3><p>Kéo vật cản màu cam lại gần hoặc ra xa cảm biến.</p></div>
+      <div><h3>Thử cảm biến HC-SR04 (mô hình 3D)</h3><p>Đầu phát T bắn sóng siêu âm 40 kHz (xanh), sóng dội lại từ vật cản về đầu thu R (cam).</p></div>
       <button class="toggle" id="snd" aria-pressed="false">🔈 Bật âm thanh còi</button>
     </div>
+    <div id="sim3d" hidden><canvas id="c3d" aria-label="Mô hình 3D cảm biến HC-SR04 và vật cản"></canvas><button class="toggle" id="closeup" aria-pressed="false">🔍 Cận cảnh cảm biến</button><div class="hint">Kéo khối cam hoặc thanh trượt để đổi khoảng cách · kéo nền để xoay</div></div>
     <div id="track"><canvas id="wave"></canvas><div class="sensor" title="HC-SR04"></div><div id="obstacle" role="slider" tabindex="0" aria-label="Khoảng cách vật cản" aria-valuemin="5" aria-valuemax="200">VẬT<br>CẢN</div></div>
+    <label class="rng"><span>Khoảng cách</span><input type="range" id="rng" min="5" max="200" step="1" value="120" aria-label="Khoảng cách vật cản (cm)"><span>200 cm</span></label>
     <div class="readout">
       <div class="ro"><small>Khoảng cách d</small><b id="d">120<sub>cm</sub></b></div>
       <div class="ro"><small>Thời gian đi + về t</small><b id="t">7000<sub>µs</sub></b></div>
@@ -371,6 +398,12 @@ footer a{color:var(--sky)}
     </div>
     <p class="planf">Để vừa 2 tiết, giáo viên có thể phát mạch mẫu và chương trình khung; các nhóm hoàn thiện vỏ và nhật kí ngoài giờ học.</p>
   </div>
+  <div class="roles rv" id="phan-vai">
+    <div class="planh"><b>Phân vai trong nhóm · 4 vai làm song song</b><span>Lập bảng phân vai ngay ở HĐ1</span></div>
+    <div class="rcards"><div class="rcard" style="--rc:#d0582a"><em>NT</em><b>Nhóm trưởng</b><span>Quản lí dự án</span></div><div class="rcard" style="--rc:#2b6cb0"><em>LT</em><b>Lập trình viên</b><span>Phụ trách lập trình</span></div><div class="rcard" style="--rc:#2e8b57"><em>KT</em><b>Kĩ thuật viên</b><span>Phụ trách lắp mạch</span></div><div class="rcard" style="--rc:#6b46c1"><em>TK</em><b>Thiết kế</b><span>Thiết kế & viết nhật kí</span></div></div>
+    <div class="rmwrap"><div class="rm"><div class="corner">Vai ↓ · Hoạt động →</div><div class="ah" style="background:#2b6cb0"><b>HĐ1</b> · 10 phút<i>Xác định vấn đề</i></div><div class="ah" style="background:#6b46c1"><b>HĐ2</b> · 20 phút<i>Thiết kế</i></div><div class="ah" style="background:#2f855a"><b>HĐ3</b> · 30 phút<i>Chế tạo & lập trình</i></div><div class="ah" style="background:#c27b00"><b>HĐ4</b> · 20 phút<i>Thử nghiệm, gỡ lỗi</i></div><div class="ah" style="background:#d64545"><b>HĐ5</b> · 10 phút<i>Trình bày, đánh giá</i></div><div class="rh" style="--rc:#d0582a"><em>NT</em><b>Nhóm trưởng</b></div><div class="cell" style="--rc:#d0582a"><small>HĐ1</small>Điều phối, lập bảng phân vai</div><div class="cell" style="--rc:#d0582a"><small>HĐ2</small>Tổ chức chấm tiêu chí, chốt ý tưởng</div><div class="cell" style="--rc:#d0582a"><small>HĐ3</small>Theo dõi tiến độ, gỡ chỗ chậm</div><div class="cell" style="--rc:#d0582a"><small>HĐ4</small>Điều phối thử ở 20 – 80 cm</div><div class="cell" style="--rc:#d0582a"><small>HĐ5</small>Trình bày sản phẩm ≤ 5 phút</div><div class="rh" style="--rc:#2b6cb0"><em>LT</em><b>Lập trình viên</b></div><div class="cell" style="--rc:#2b6cb0"><small>HĐ1</small>Tìm hiểu cách cảm biến đo</div><div class="cell" style="--rc:#2b6cb0"><small>HĐ2</small>Vẽ sơ đồ khối thuật toán</div><div class="cell" style="--rc:#2b6cb0"><small>HĐ3</small>Viết code tuần tự – rẽ nhánh – lặp</div><div class="cell" style="--rc:#2b6cb0"><small>HĐ4</small>Gỡ lỗi, chỉnh ngưỡng cảnh báo</div><div class="cell" style="--rc:#2b6cb0"><small>HĐ5</small>Giải thích chương trình</div><div class="rh" style="--rc:#2e8b57"><em>KT</em><b>Kĩ thuật viên</b></div><div class="cell" style="--rc:#2e8b57"><small>HĐ1</small>Nhận và kiểm tra bộ linh kiện</div><div class="cell" style="--rc:#2e8b57"><small>HĐ2</small>Vẽ sơ đồ đấu nối trên Cirkit</div><div class="cell" style="--rc:#2e8b57"><small>HĐ3</small>Lắp Arduino, cảm biến, còi, rung</div><div class="cell" style="--rc:#2e8b57"><small>HĐ4</small>Kiểm tra dây, chỉnh vị trí cảm biến</div><div class="cell" style="--rc:#2e8b57"><small>HĐ5</small>Demo thiết bị trước lớp</div><div class="rh" style="--rc:#6b46c1"><em>TK</em><b>Thiết kế</b></div><div class="cell" style="--rc:#6b46c1"><small>HĐ1</small>Ghi vấn đề, nhu cầu vào nhật kí</div><div class="cell" style="--rc:#6b46c1"><small>HĐ2</small>Phác thảo 2 – 3 ý tưởng, bản vẽ</div><div class="cell" style="--rc:#6b46c1"><small>HĐ3</small>Làm vỏ, chụp ảnh, ghi nhật kí</div><div class="cell" style="--rc:#6b46c1"><small>HĐ4</small>Ghi bảng số liệu, nhật kí lỗi</div><div class="cell" style="--rc:#6b46c1"><small>HĐ5</small>Hoàn thiện nhật kí, chấm chéo</div></div></div>
+    <p class="planf"><b>Không ai ngồi chờ ai.</b> Trong khi lập trình viên viết code, kĩ thuật viên lắp mạch, bạn thiết kế làm vỏ và ghi nhật kí, còn nhóm trưởng giữ tiến độ. Mỗi người luôn có việc ở cả 5 hoạt động, nên nhóm làm xong thiết bị chạy được trong 90 phút.</p>
+  </div>
   <div class="cycle">
     <a href="#b1" style="--c:#2b6cb0"><div class="num" style="background:#2b6cb0">1</div><b>Xác định vấn đề</b><small>HĐ1</small></a>
     <a href="#b2" style="--c:#287a7a"><div class="num" style="background:#287a7a">2</div><b>Nghiên cứu</b><small>HĐ1 – 2</small></a>
@@ -385,7 +418,7 @@ footer a{color:var(--sky)}
     <article class="step rv" id="b1" style="--c:#2b6cb0"><div class="dot" style="background:var(--c)">1</div><div class="body">
       <div><span class="week">HĐ1 · 10 PHÚT</span><h3>Xác định vấn đề</h3><div class="en">Define the problem</div>
         <p class="q">Người dùng gặp khó khăn gì?</p>
-        <ul><li>Xem video, thảo luận khó khăn khi đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li><li>Phân vai trong nhóm.</li></ul>
+        <ul><li>Xem video, thảo luận khó khăn khi đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li><li>Phân 4 vai: nhóm trưởng, lập trình viên, kĩ thuật viên, thiết kế (<a href="#phan-vai">xem bảng</a>).</li></ul>
         <div class="out">Sản phẩm: <b>bản mô tả vấn đề</b></div>
         <blockquote class="quote">“Họ dễ va chạm vì họ không thấy đường và không có ai nói cho họ biết có chướng ngại vật. Thiết bị của nhóm giúp báo động… phía trước có vật chắn.”<cite>Nhật kí nhóm 3, lớp 8A4</cite></blockquote>
       </div>
@@ -395,7 +428,7 @@ footer a{color:var(--sky)}
     <article class="step rv" id="b2" style="--c:#287a7a"><div class="dot" style="background:var(--c)">2</div><div class="body">
       <div><span class="week">HĐ1 – 2</span><h3>Nghiên cứu</h3><div class="en">Research</div>
         <p class="q">Dùng kiến thức nào để giải?</p>
-        <ul><li>Sóng siêu âm, phản xạ âm (KHTN 8).</li><li>Cảm biến HC-SR04, vi điều khiển Arduino.</li><li>Cấu trúc rẽ nhánh, lặp để ra lệnh cảnh báo (Tin học 8).</li><li>Đo khoảng cách: d = (v × t) / 2, với v ≈ 343 m/s.</li></ul>
+        <ul><li>Sóng âm, phản xạ âm (KHTN 7).</li><li>Cảm biến HC-SR04, vi điều khiển Arduino.</li><li>Cấu trúc rẽ nhánh, lặp để ra lệnh cảnh báo (Tin học 8).</li><li>Đo khoảng cách: d = (v × t) / 2, với v ≈ 343 m/s.</li></ul>
         <div class="out">Sản phẩm: <b>sơ đồ khối, ghi chép nghiên cứu</b></div>
       </div>
       <div class="ev"><figure class="wide"><img src="assets/img/block_diagram.jpg" alt="Sơ đồ khối thiết bị" loading="lazy"><figcaption>Sơ đồ khối</figcaption></figure><figure><img src="assets/img/hs1.jpg" alt="Học sinh tìm hiểu cảm biến" loading="lazy"><figcaption>Tìm hiểu cảm biến</figcaption></figure><figure><img src="assets/img/wiring.jpg" alt="Sơ đồ đấu nối" loading="lazy"><figcaption>Sơ đồ đấu nối</figcaption></figure></div>
@@ -449,7 +482,7 @@ footer a{color:var(--sky)}
   <span class="eyebrow">04 · Tích hợp liên môn</span>
   <h2>Một dự án, <em>bốn môn học</em>.</h2>
   <div class="stem">
-    <div class="sc rv" style="background:linear-gradient(150deg,#2b6cb0,#1a4a85)"><div class="L">S</div><h4>Khoa học</h4><p>Sóng siêu âm, phản xạ âm, mạch điện đơn giản (KHTN 8).</p></div>
+    <div class="sc rv" style="background:linear-gradient(150deg,#2b6cb0,#1a4a85)"><div class="L">S</div><h4>Khoa học</h4><p>Sóng âm, phản xạ âm (KHTN 7); mạch điện đơn giản (KHTN 8).</p></div>
     <div class="sc rv" style="background:linear-gradient(150deg,#287a7a,#1b5656)"><div class="L">T</div><h4>Công nghệ</h4><p>Arduino, lập trình điều khiển (Tin học 8), mô phỏng mạch trên Cirkit Designer.</p></div>
     <div class="sc rv" style="background:linear-gradient(150deg,#d08a10,#a66800)"><div class="L">E</div><h4>Kĩ thuật</h4><p>Quy trình thiết kế kĩ thuật: lắp ráp, thử nghiệm, cải tiến sản phẩm thật.</p></div>
     <div class="sc rv" style="background:linear-gradient(150deg,#d64545,#a52e2e)"><div class="L">M</div><h4>Toán học</h4><p>Đo đạc, tính khoảng cách, phân tích sai số từ dữ liệu thử nghiệm.</p></div>
@@ -592,7 +625,7 @@ addEventListener('resize',place);place();
 function ensureAudio(){if(!audio&&soundOn){try{audio=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}}
 $('snd').addEventListener('click',e=>{soundOn=!soundOn;e.currentTarget.setAttribute('aria-pressed',soundOn);e.currentTarget.textContent=soundOn?'🔊 Tắt âm thanh còi':'🔈 Bật âm thanh còi';ensureAudio();if(audio&&audio.state==='suspended')audio.resume()});
 function beep(len){if(!(soundOn&&audio))return;const o=audio.createOscillator(),g=audio.createGain();o.type='square';o.frequency.value=2300;g.gain.value=.04;o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+len/1000)}
-let simVisible=false;new IntersectionObserver(es=>{simVisible=es[0].isIntersecting},{threshold:0}).observe(track);
+let simVisible=false;new IntersectionObserver(es=>{simVisible=es[0].isIntersecting},{threshold:0}).observe($('thu-cam-bien'));
 let lastP=0;
 function sim(ts){
   requestAnimationFrame(sim);if(!simVisible)return;
@@ -610,9 +643,133 @@ function sim(ts){
     const s=$('status');s.animate([{transform:'scale(1.04)'},{transform:'scale(1)'}],{duration:160})}
 }
 requestAnimationFrame(sim);
+/* 3D HC-SR04 model (three.js r128, loaded on demand) */
+(function(){
+const box=$('sim3d'),cv=$('c3d'),rng=$('rng');
+rng.addEventListener('input',()=>{dist=+rng.value;place()});
+let started=false;
+new IntersectionObserver((es,o)=>{if(started||!es[0].isIntersecting)return;started=true;o.disconnect();
+  const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+  sc.onload=()=>document.fonts.ready.then(init);document.head.appendChild(sc)},{rootMargin:'600px'}).observe($('thu-cam-bien'));
+function init(){
+  let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return}
+  if(!R.getContext())return;
+  box.hidden=false;track.style.display='none';
+  R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+  const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.5,1000);
+  S.add(new THREE.HemisphereLight(0xdcecff,0x0b1d3a,.95));
+  const sun=new THREE.DirectionalLight(0xffffff,.95);sun.position.set(-30,80,70);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+  Object.assign(sun.shadow.camera,{left:-40,right:100,top:50,bottom:-50,near:1,far:300});S.add(sun);
+  const fill=new THREE.DirectionalLight(0x9fd0ff,.35);fill.position.set(60,20,-40);S.add(fill);
+  const SC=3.2,K=.36,FACE=(0.08+1.2)*SC,GY=-9;const wxd=d=>FACE+d*K;
+  const std=(c,m=0,r=.6)=>new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r});
+  function tex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t}
+  function label(txt,o={}){const fs=44,f=`800 ${fs}px "Be Vietnam Pro",sans-serif`;const m=document.createElement('canvas').getContext('2d');m.font=f;
+    const w=Math.ceil(m.measureText(txt).width)+fs*1.1,h=Math.round(fs*1.55);
+    const t=tex(w,h,(x)=>{if(o.bg!==null){x.fillStyle=o.bg||'rgba(8,26,54,.82)';x.beginPath();x.moveTo(h/2,0);x.arcTo(w,0,w,h,h/2);x.arcTo(w,h,0,h,h/2);x.arcTo(0,h,0,0,h/2);x.arcTo(0,0,w,0,h/2);x.fill()}
+      x.font=f;x.fillStyle=o.color||'#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,w/2,h/2+2)});
+    const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthTest:false,transparent:true,sizeAttenuation:false}));
+    const H=o.h||.075;s.scale.set(H*w/h,H,1);s.renderOrder=20;s.userData={w,h,H};return s}
+  /* ---------- ground + scale ---------- */
+  const ground=new THREE.Mesh(new THREE.PlaneGeometry(260,120),new THREE.MeshStandardMaterial({color:0x10305c,roughness:1}));
+  ground.rotation.x=-Math.PI/2;ground.position.set(40,GY,0);ground.receiveShadow=true;S.add(ground);
+  const grid=new THREE.GridHelper(240,48,0x2a568f,0x1c4377);grid.position.set(40,GY+.01,0);S.add(grid);
+  [[0,20,0xff6b5b],[20,80,0xf5a524],[80,200,0x3ecf8e]].forEach(([a,b,c])=>{const m=new THREE.Mesh(new THREE.PlaneGeometry((b-a)*K,2.4),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.8}));m.rotation.x=-Math.PI/2;m.position.set(wxd((a+b)/2),GY+.03,15);S.add(m)});
+  for(let d=0;d<=200;d+=50){const s=label(d+' cm',{bg:null,color:'#bcd3ee',h:.034});s.position.set(wxd(d),GY+.1,19.5);S.add(s);
+    const t=new THREE.Mesh(new THREE.PlaneGeometry(.3,3.6),new THREE.MeshBasicMaterial({color:0xdbe8f7}));t.rotation.x=-Math.PI/2;t.position.set(wxd(d),GY+.04,15);S.add(t)}
+  /* ---------- HC-SR04 (real size in cm, scaled) ---------- */
+  const sen=new THREE.Group();
+  const front=tex(1024,456,(x,w,h)=>{x.fillStyle='#1660b8';x.fillRect(0,0,w,h);
+    x.strokeStyle='rgba(255,255,255,.18)';x.lineWidth=3;for(const [a,b,c,d] of [[120,330,420,330],[600,330,900,330],[300,380,720,380]]){x.beginPath();x.moveTo(a,b);x.lineTo(c,d);x.stroke()}
+    x.fillStyle='#fff';x.textAlign='center';x.font='800 50px Arial';x.fillText('HC-SR04',w/2,h*.62);
+    x.font='800 60px Arial';x.fillText('T',w*.1,h*.2);x.fillText('R',w*.9,h*.2);
+    x.font='700 34px Arial';['Vcc','Trig','Echo','Gnd'].forEach((t,i)=>x.fillText(t,w/2+(i-1.5)*120,h*.9));
+    x.fillStyle='#d9c07a';[[40,40],[w-40,40],[40,h-40],[w-40,h-40]].forEach(([a,b])=>{x.beginPath();x.arc(a,b,22,0,7);x.fill();x.fillStyle='#0b3c7a';x.beginPath();x.arc(a,b,12,0,7);x.fill();x.fillStyle='#d9c07a'})});
+  const pcbM=std(0x1660b8,.1,.55);
+  const pcb=new THREE.Mesh(new THREE.BoxGeometry(.16,2.0,4.5),[new THREE.MeshStandardMaterial({map:front,roughness:.5}),pcbM,pcbM,pcbM,pcbM,pcbM]);
+  pcb.castShadow=true;sen.add(pcb);
+  const mesh=tex(256,256,(x,w)=>{x.fillStyle='#2a2f36';x.fillRect(0,0,w,w);x.fillStyle='#596472';for(let i=6;i<w;i+=13)for(let j=6;j<w;j+=13)x.fillRect(i,j,7,7)});
+  const can=std(0xc9d0d9,.35,.32),ringM=std(0xaab4c1,.4,.3);
+  const tr={};
+  [['T',1.3],['R',-1.3]].forEach(([n,z])=>{const g=new THREE.Group();
+    const c=new THREE.Mesh(new THREE.CylinderGeometry(.8,.8,1.2,48,1,true),can);c.rotation.z=Math.PI/2;c.position.x=.6;c.castShadow=true;g.add(c);
+    const lip=new THREE.Mesh(new THREE.TorusGeometry(.76,.05,10,48),ringM);lip.rotation.y=Math.PI/2;lip.position.x=1.2;g.add(lip);
+    const cap=new THREE.Mesh(new THREE.CircleGeometry(.74,48),new THREE.MeshStandardMaterial({map:mesh,roughness:.9}));cap.rotation.y=Math.PI/2;cap.position.x=1.19;g.add(cap);
+    g.position.set(.08,0,z);sen.add(g);tr[n]=z});
+  const xtal=new THREE.Mesh(new THREE.BoxGeometry(.32,.36,1.05),can);xtal.position.set(.24,.6,0);xtal.castShadow=true;sen.add(xtal);
+  [[-.3,1.2],[-.3,-1.2],[-.3,0]].forEach(([y,z],i)=>{const ic=new THREE.Mesh(new THREE.BoxGeometry(.12,.5,i==2?.9:.6),std(0x15181c,0,.5));ic.position.set(-.14,y+(i==2?.35:0),z);sen.add(ic)});
+  const hdr=new THREE.Mesh(new THREE.BoxGeometry(.25,.25,1.02),std(0x111111,0,.6));hdr.position.set(0,-1.12,0);sen.add(hdr);
+  const gold=std(0xd8b04a,1,.25),pinX=[];
+  [.381,.127,-.127,-.381].forEach(z=>{const p=new THREE.Mesh(new THREE.BoxGeometry(.064,.62,.064),gold);p.position.set(0,-1.55,z);sen.add(p);pinX.push(z)});
+  sen.scale.setScalar(SC);sen.position.set(0,0,0);S.add(sen);
+  // jumper wires to the ground (Vcc red, Trig yellow, Echo green, Gnd black)
+  [0xe23d3d,0xf2c230,0x3fbf6f,0x23262b].forEach((c,i)=>{const z=pinX[i]*SC,y0=-1.86*SC;
+    const cur=new THREE.CatmullRomCurve3([new THREE.Vector3(0,y0,z),new THREE.Vector3(-.2,y0-1.6,z*1.4),new THREE.Vector3(-4,GY+.4,z*2.2),new THREE.Vector3(-14,GY+.25,z*3+(i-1.5)*.6)]);
+    const w=new THREE.Mesh(new THREE.TubeGeometry(cur,40,.16,8),std(c,0,.45));w.castShadow=true;S.add(w)});
+  const post=new THREE.Mesh(new THREE.CylinderGeometry(.35,.7,-1*SC-GY,16),std(0x7d8a9c,.6,.4));post.position.set(-.6,(GY-1*SC)/2,0);post.castShadow=true;S.add(post);
+  const tagT=label('Đầu phát T · Trig',{h:.045}),tagR=label('Đầu thu R · Echo',{h:.045}),tagS=label('Cảm biến HC-SR04',{h:.04});S.add(tagT,tagR,tagS);tagS.position.set(0,2.3*SC,0);
+  tagT.position.set(1.4*SC,1.55*SC,tr.T*SC+2.2);tagR.position.set(1.4*SC,-1.0*SC,tr.R*SC-2.2);
+  /* ---------- obstacle ---------- */
+  const obM=new THREE.MeshStandardMaterial({color:0xf5a524,roughness:.55,emissive:0xff6a00,emissiveIntensity:0,transparent:true,opacity:1});
+  const obs=new THREE.Mesh(new THREE.BoxGeometry(3,17,24),obM);obs.castShadow=true;obs.receiveShadow=true;S.add(obs);
+  const obTag=label('Vật cản · kéo tôi',{bg:'rgba(245,165,36,.95)',color:'#0b1f3d',h:.042});S.add(obTag);
+  const dl=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3(1,0,0)]),new THREE.LineDashedMaterial({color:0xffffff,dashSize:1.2,gapSize:.8,transparent:true,opacity:.75}));
+  dl.position.set(FACE,GY+.3,-9);S.add(dl);
+  let dTag=null,dShown=-1;
+  /* ---------- sound waves ---------- */
+  const TH=.27;const capOut=new THREE.SphereGeometry(1,48,10,0,Math.PI*2,0,TH);capOut.rotateZ(-Math.PI/2);
+  const capBack=capOut.clone();capBack.rotateY(Math.PI);
+  const waves=[];
+  function wave(col,geo){const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));m.visible=false;S.add(m);return m}
+  for(let i=0;i<4;i++)waves.push({o:wave(0x7cc4ff,capOut),o2:wave(0x7cc4ff,capOut),b:wave(0xffb54a,capBack),b2:wave(0xffb54a,capBack),t:-1e9});
+  let wi=0,lastW=0;
+  /* ---------- camera ---------- */
+  const views={wide:{t:new THREE.Vector3(32,-3,0),r:92,az:.38,el:.3},close:{t:new THREE.Vector3(2.4,-.6,0),r:30,az:.62,el:.2}};
+  const cur={t:views.wide.t.clone(),r:92,az:.38,el:.3},goal={t:views.wide.t.clone(),r:92,az:.38,el:.3};
+  let mode='wide';
+  $('closeup').addEventListener('click',e=>{mode=mode==='wide'?'close':'wide';const v=views[mode];goal.t.copy(v.t);Object.assign(goal,{r:v.r,az:v.az,el:v.el});
+    e.currentTarget.textContent=mode==='wide'?'🔍 Cận cảnh cảm biến':'↩ Xem toàn cảnh';e.currentTarget.setAttribute('aria-pressed',mode==='close')});
+  function setCam(){const c=Math.cos(cur.el);cam.position.set(cur.t.x+cur.r*Math.sin(cur.az)*c+cur.r*.0,cur.t.y+cur.r*Math.sin(cur.el),cur.t.z+cur.r*Math.cos(cur.az)*c);cam.lookAt(cur.t)}
+  /* ---------- interaction ---------- */
+  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),-(GY+8)),hit=new THREE.Vector3();
+  let mode2=null,px=0,py=0;
+  function toNdc(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam)}
+  cv.addEventListener('pointerdown',e=>{toNdc(e);ensureAudio();
+    if(ray.intersectObject(obs).length){mode2='drag';cv.style.cursor='grabbing'}else{mode2='orbit'}
+    px=e.clientX;py=e.clientY;cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener('pointermove',e=>{
+    if(!mode2){toNdc(e);cv.style.cursor=ray.intersectObject(obs).length?'grab':'default';return}
+    if(mode2==='drag'){toNdc(e);if(ray.ray.intersectPlane(plane,hit)){dist=Math.max(MIN,Math.min(MAX,(hit.x-1.5-FACE)/K));place()}}
+    else{goal.az-=(e.clientX-px)*.006;goal.el=Math.max(.04,Math.min(1.25,goal.el+(e.clientY-py)*.004));px=e.clientX;py=e.clientY}});
+  const up=()=>{mode2=null;cv.style.cursor='default'};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  /* ---------- resize / visibility ---------- */
+  function size(){const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();views.wide.r=92*Math.max(1,1.5/cam.aspect);views.wide.t.x=cam.aspect<1.2?28:32;views.close.r=30*Math.max(1,1.5/cam.aspect);goal.r=views[mode].r}
+  new ResizeObserver(size).observe(box);size();
+  let vis=true;new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:0}).observe(box);
+  /* ---------- loop ---------- */
+  function frame(ts){requestAnimationFrame(frame);if(!vis)return;
+    for(const k of ['r','az','el'])cur[k]+=(goal[k]-cur[k])*.1;cur.t.lerp(goal.t,.1);setCam();
+    const ox=wxd(dist);obs.position.set(ox+1.5,GY+8.5,0);obTag.position.set(ox+1.5,GY+19.5,0);
+    dl.scale.x=Math.max(.01,ox-FACE);dl.computeLineDistances();
+    const dr=Math.round(dist);if(dr!==dShown){dShown=dr;if(dTag){S.remove(dTag);dTag.material.map.dispose();dTag.material.dispose()}dTag=label('d = '+dr+' cm',{h:.042,bg:'rgba(255,255,255,.92)',color:'#0b1f3d'});S.add(dTag)}
+    dTag.position.set((FACE+ox)/2,GY+2.4,-9);
+    rng.value=dr;
+    const span=ox-FACE,v=.115,T=reduce?1800:700;
+    if(ts-lastW>T){const w=waves[wi++%waves.length];w.t=ts;lastW=ts}
+    let lit=0;
+    for(const w of waves){const el=(ts-w.t)*v;
+      const out=el>0&&el<span,back=el>=span&&el<2*span+2;
+      for(const [m,off] of [[w.o,0],[w.o2,-1.4]]){const r=el+off;m.visible=out&&r>.2;if(m.visible){m.position.set(FACE,0,tr.T*SC);m.scale.setScalar(r);m.material.opacity=(off?.3:.7)*(1-.55*r/Math.max(span,1))}}
+      for(const [m,off] of [[w.b,0],[w.b2,-1.4]]){const r=el-span+off;m.visible=back&&r>.2;if(m.visible){m.position.set(ox,0,0);m.scale.setScalar(r);m.material.opacity=(off?.28:.6)*(1-.6*Math.min(1,r/Math.max(span,1)))}}
+      if(el>=span&&el<span+8)lit=Math.max(lit,1-(el-span)/8)}
+    obM.emissiveIntensity=.55*lit;const cl=mode==='close';obM.opacity+=((cl?.28:1)-obM.opacity)*.12;obM.depthWrite=obM.opacity>.9;tagT.visible=tagR.visible=cl;tagS.visible=obTag.visible=!cl;
+    R.render(S,cam)}
+  requestAnimationFrame(frame)}
+})();
+
 
 /* video chapters */
-const v=$('v');const ch=[["Mở đầu",0],["Chu trình EDP",10.6],["Bước 1",24.2],["Bước 2",34.6],["Bước 3",46.8],["Bước 4",58.9],["Bước 5",75.6],["Thử gậy ngoài hành lang",88.4],["Bước 6",98.4],["Móc khóa “con sứa”",106.9],["Gậy dò đường",124],["Sản phẩm",140.2]];
+const v=$('v');const ch=[["Mở đầu",0],["Chu trình EDP",10.6],["Phân vai",24.2],["Bước 1",37.9],["Bước 2",48.2],["Bước 3",60.4],["Bước 4",72.5],["Bước 5",89.2],["Thử gậy ngoài hành lang",104.2],["Bước 6",114.2],["Móc khóa “con sứa”",122.7],["Gậy dò đường",139.8],["Sản phẩm",156.0]];
 ch.forEach(([n,t])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{v.currentTime=t;v.play()};$('chap').appendChild(b)});
 
 /* lightbox */
