@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FeelTech · Thiết bị hỗ trợ người khiếm thị · Bài giảng STEM khối 8</title>
-<meta name="description" content="FeelTech: dự án STEM khối 8, Trường THCS và THPT Đinh Thiện Lý. 310 học sinh, khoảng 80 nhóm, 6 bước quy trình thiết kế kĩ thuật để làm thiết bị cảnh báo vật cản cho người khiếm thị.">
+<meta name="description" content="FeelTech: bài học STEM 2 tiết cho khối 8, Trường THCS và THPT Đinh Thiện Lý. 310 học sinh, khoảng 80 nhóm, đi qua 6 bước quy trình thiết kế kĩ thuật để làm thiết bị cảnh báo vật cản cho người khiếm thị.">
 <meta property="og:title" content="FeelTech · Công nghệ vì cộng đồng">
 <meta property="og:description" content="310 học sinh khối 8 đi trọn 6 bước của kĩ sư để làm thiết bị cảnh báo vật cản cho người khiếm thị.">
 <meta property="og:image" content="https://vuongndlst.github.io/feeltech/assets/img/video_poster.jpg">
@@ -180,6 +180,16 @@ nav.solid{background:rgba(11,31,61,.86);backdrop-filter:blur(14px);box-shadow:0 
 .score i::after{content:"";display:block;height:100%;width:var(--w);background:var(--c);border-radius:6px}
 .score .win{color:var(--c)}
 
+.plan{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:30px;box-shadow:0 6px 30px -18px rgba(11,31,61,.25)}
+.planh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline;margin-bottom:14px}
+.planh b{font-size:19px}.planh span{color:var(--muted);font-size:14px}
+.tl{display:flex;gap:8px}
+.tl>div{border-radius:16px;color:#fff;padding:12px 14px;display:flex;flex-direction:column;min-width:0}
+.tl .m{font-size:30px;font-weight:900;line-height:1}.tl .m small{font-size:14px;font-weight:700}
+.tl .a{font-size:14.5px;font-weight:700;line-height:1.3;margin-top:8px}
+.tl .s{font-size:12.5px;opacity:.9;margin-top:auto;padding-top:8px;font-weight:600}
+.planf{color:var(--muted);font-size:14px;margin-top:12px}
+@media (max-width:760px){.tl{flex-direction:column}.tl>div{flex:none!important}}
 /* STEM */
 .stem{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
 @media (max-width:900px){.stem{grid-template-columns:repeat(2,1fr)}}
@@ -281,16 +291,16 @@ footer a{color:var(--sky)}
       <span class="pill">Cuộc thi “Thiết kế ứng dụng bài giảng STEM” · <b>Lần 6 · 2026</b></span>
       <h1>Feel<span>Tech</span></h1>
       <p class="sub">Học sinh khối 8 làm thiết bị cảnh báo vật cản cho người khiếm thị.</p>
-      <p class="sub2">Bài giảng STEM theo dạy học dự án. Học sinh đi trọn 6 bước của quy trình thiết kế kĩ thuật, từ hiểu nhu cầu người dùng tới nguyên mẫu chạy được.</p>
+      <p class="sub2">Bài học STEM 2 tiết (90 phút) tại lớp, môn KHTN 8 và Tin học 8. Qua 5 hoạt động, học sinh đi trọn 6 bước của quy trình thiết kế kĩ thuật, từ hiểu nhu cầu người dùng tới nguyên mẫu chạy được.</p>
       <div class="btns">
         <a class="btn primary" href="#video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video 2 phút</a>
         <a class="btn ghost" href="#thu-cam-bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="12" r="2.5"/><path d="M12 7a7 7 0 0 1 0 10M16 4a11 11 0 0 1 0 16"/></svg>Thử cảm biến</a>
       </div>
     </div>
     <div class="stats">
-      <div class="stat rv"><div class="n" data-count="310">310</div><div class="l">học sinh khối 8 tham gia</div></div>
+      <div class="stat rv"><div class="n" data-count="310">310</div><div class="l">học sinh khối 8 đã học</div></div>
       <div class="stat rv"><div class="n">~<span data-count="80">80</span></div><div class="l">nhóm, mỗi nhóm một nguyên mẫu</div></div>
-      <div class="stat rv"><div class="n" data-count="4">4</div><div class="l">tuần · 2 tiết KHTN + 2 tiết Tin mỗi tuần</div></div>
+      <div class="stat rv"><div class="n"><span data-count="2">2</span><small style="font-size:.45em"> tiết</small></div><div class="l">90 phút tại lớp, 5 hoạt động</div></div>
       <div class="stat rv"><div class="n" data-count="6">6</div><div class="l">bước EDP, lặp lại tới khi đạt</div></div>
     </div>
   </div>
@@ -349,22 +359,33 @@ footer a{color:var(--sky)}
 <section id="edp" style="--c1:#2b6cb0;--c6:#d64545"><div class="wrap">
   <span class="eyebrow">03 · Quy trình thiết kế kĩ thuật</span>
   <h2>Học sinh đi trọn <em>6 bước của kĩ sư</em>.</h2>
-  <p class="lead">Mỗi bước có sản phẩm ghi trong nhật kí dự án. Ảnh và trích dẫn bên dưới lấy từ nhật kí thật của học sinh.</p>
+  <p class="lead">Bài học gói trong 2 tiết (90 phút) với 5 hoạt động. Mỗi hoạt động gắn với các bước EDP và có sản phẩm ghi trong nhật kí dự án. Ảnh và trích dẫn bên dưới lấy từ nhật kí thật của học sinh.</p>
+  <div class="plan rv">
+    <div class="planh"><b>Tiến trình bài học · 2 tiết (90 phút)</b><span>Theo giáo án dự thi</span></div>
+    <div class="tl">
+      <div style="flex:13;background:#2b6cb0"><div class="m">10<small> phút</small></div><div class="a">HĐ1 · Xác định vấn đề, phân vai</div><div class="s">Bước 1 – 2</div></div>
+      <div style="flex:20;background:#6b46c1"><div class="m">20<small> phút</small></div><div class="a">HĐ2 · Thiết kế: phác thảo, chọn ý tưởng, vẽ mạch</div><div class="s">Bước 2 – 3 – 4</div></div>
+      <div style="flex:30;background:#2f855a"><div class="m">30<small> phút</small></div><div class="a">HĐ3 · Chế tạo &amp; lập trình điều khiển</div><div class="s">Bước 5</div></div>
+      <div style="flex:20;background:#c27b00"><div class="m">20<small> phút</small></div><div class="a">HĐ4 · Thử nghiệm, gỡ lỗi, cải tiến</div><div class="s">Bước 5 – 6</div></div>
+      <div style="flex:13;background:#d64545"><div class="m">10<small> phút</small></div><div class="a">HĐ5 · Trình bày, đánh giá</div><div class="s">Bước 6</div></div>
+    </div>
+    <p class="planf">Để vừa 2 tiết, giáo viên có thể phát mạch mẫu và chương trình khung; các nhóm hoàn thiện vỏ và nhật kí ngoài giờ học.</p>
+  </div>
   <div class="cycle">
-    <a href="#b1" style="--c:#2b6cb0"><div class="num" style="background:#2b6cb0">1</div><b>Xác định vấn đề</b><small>Tuần 1</small></a>
-    <a href="#b2" style="--c:#287a7a"><div class="num" style="background:#287a7a">2</div><b>Nghiên cứu</b><small>Tuần 1</small></a>
-    <a href="#b3" style="--c:#6b46c1"><div class="num" style="background:#6b46c1">3</div><b>Lên &amp; chọn ý tưởng</b><small>Tuần 1</small></a>
-    <a href="#b4" style="--c:#c27b00"><div class="num" style="background:#c27b00">4</div><b>Thiết kế</b><small>Tuần 2</small></a>
-    <a href="#b5" style="--c:#2f855a"><div class="num" style="background:#2f855a">5</div><b>Chế tạo &amp; thử nghiệm</b><small>Tuần 3</small></a>
-    <a href="#b6" style="--c:#d64545"><div class="num" style="background:#d64545">6</div><b>Cải tiến</b><small>Tuần 4</small></a>
+    <a href="#b1" style="--c:#2b6cb0"><div class="num" style="background:#2b6cb0">1</div><b>Xác định vấn đề</b><small>HĐ1</small></a>
+    <a href="#b2" style="--c:#287a7a"><div class="num" style="background:#287a7a">2</div><b>Nghiên cứu</b><small>HĐ1 – 2</small></a>
+    <a href="#b3" style="--c:#6b46c1"><div class="num" style="background:#6b46c1">3</div><b>Lên &amp; chọn ý tưởng</b><small>HĐ2</small></a>
+    <a href="#b4" style="--c:#c27b00"><div class="num" style="background:#c27b00">4</div><b>Thiết kế</b><small>HĐ2</small></a>
+    <a href="#b5" style="--c:#2f855a"><div class="num" style="background:#2f855a">5</div><b>Chế tạo &amp; thử nghiệm</b><small>HĐ3 – 4</small></a>
+    <a href="#b6" style="--c:#d64545"><div class="num" style="background:#d64545">6</div><b>Cải tiến</b><small>HĐ4 – 5</small></a>
     <div class="loopnote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg>Chưa đạt thì quay lại bước 4 – 5 và thử lại.</div>
   </div>
 
   <div class="steps">
     <article class="step rv" id="b1" style="--c:#2b6cb0"><div class="dot" style="background:var(--c)">1</div><div class="body">
-      <div><span class="week">TUẦN 1</span><h3>Xác định vấn đề</h3><div class="en">Define the problem</div>
+      <div><span class="week">HĐ1 · 10 PHÚT</span><h3>Xác định vấn đề</h3><div class="en">Define the problem</div>
         <p class="q">Người dùng gặp khó khăn gì?</p>
-        <ul><li>Tìm hiểu nhu cầu đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li></ul>
+        <ul><li>Xem video, thảo luận khó khăn khi đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li><li>Phân vai trong nhóm.</li></ul>
         <div class="out">Sản phẩm: <b>bản mô tả vấn đề</b></div>
         <blockquote class="quote">“Họ dễ va chạm vì họ không thấy đường và không có ai nói cho họ biết có chướng ngại vật. Thiết bị của nhóm giúp báo động… phía trước có vật chắn.”<cite>Nhật kí nhóm 3, lớp 8A4</cite></blockquote>
       </div>
@@ -372,18 +393,18 @@ footer a{color:var(--sky)}
     </div></article>
 
     <article class="step rv" id="b2" style="--c:#287a7a"><div class="dot" style="background:var(--c)">2</div><div class="body">
-      <div><span class="week">TUẦN 1</span><h3>Nghiên cứu</h3><div class="en">Research</div>
+      <div><span class="week">HĐ1 – 2</span><h3>Nghiên cứu</h3><div class="en">Research</div>
         <p class="q">Dùng kiến thức nào để giải?</p>
-        <ul><li>Sóng siêu âm, phản xạ âm (KHTN 8).</li><li>Cảm biến HC-SR04, vi điều khiển Arduino.</li><li>Đo khoảng cách: d = (v × t) / 2, với v ≈ 343 m/s.</li></ul>
+        <ul><li>Sóng siêu âm, phản xạ âm (KHTN 8).</li><li>Cảm biến HC-SR04, vi điều khiển Arduino.</li><li>Cấu trúc rẽ nhánh, lặp để ra lệnh cảnh báo (Tin học 8).</li><li>Đo khoảng cách: d = (v × t) / 2, với v ≈ 343 m/s.</li></ul>
         <div class="out">Sản phẩm: <b>sơ đồ khối, ghi chép nghiên cứu</b></div>
       </div>
       <div class="ev"><figure class="wide"><img src="assets/img/block_diagram.jpg" alt="Sơ đồ khối thiết bị" loading="lazy"><figcaption>Sơ đồ khối</figcaption></figure><figure><img src="assets/img/hs1.jpg" alt="Học sinh tìm hiểu cảm biến" loading="lazy"><figcaption>Tìm hiểu cảm biến</figcaption></figure><figure><img src="assets/img/wiring.jpg" alt="Sơ đồ đấu nối" loading="lazy"><figcaption>Sơ đồ đấu nối</figcaption></figure></div>
     </div></article>
 
     <article class="step rv" id="b3" style="--c:#6b46c1"><div class="dot" style="background:var(--c)">3</div><div class="body">
-      <div><span class="week">TUẦN 1</span><h3>Lên &amp; chọn ý tưởng</h3><div class="en">Brainstorm &amp; choose</div>
+      <div><span class="week">HĐ2 · 20 PHÚT</span><h3>Lên &amp; chọn ý tưởng</h3><div class="en">Brainstorm &amp; choose</div>
         <p class="q">Chọn ý tưởng bằng tiêu chí, không bằng cảm tính.</p>
-        <ul><li>Mỗi nhóm phác thảo 3 ý tưởng.</li><li>Chấm thang 10 theo an toàn, đơn giản, hiệu quả và 1 tiêu chí nhóm tự đặt.</li></ul>
+        <ul><li>Mỗi nhóm phác thảo 2 – 3 ý tưởng.</li><li>Chấm thang 10 theo an toàn, đơn giản, hiệu quả và 1 tiêu chí nhóm tự đặt.</li></ul>
         <div class="score">
           <div><span class="win">Móc khóa ✓</span><i style="--w:98%"></i><b class="win">9,8</b></div>
           <div><span>Vòng chân</span><i style="--w:88%;--c:#a99bd6"></i><b>8,8</b></div>
@@ -395,18 +416,18 @@ footer a{color:var(--sky)}
     </div></article>
 
     <article class="step rv" id="b4" style="--c:#c27b00"><div class="dot" style="background:var(--c)">4</div><div class="body">
-      <div><span class="week">TUẦN 2</span><h3>Thiết kế</h3><div class="en">Design</div>
+      <div><span class="week">HĐ2 · 20 PHÚT</span><h3>Thiết kế</h3><div class="en">Design</div>
         <p class="q">Vẽ trước, mô phỏng trước khi lắp thật.</p>
-        <ul><li>Sơ đồ mạch trên Cirkit Designer.</li><li>Bản vẽ 2D/3D, danh sách vật liệu, kế hoạch tuần 3.</li><li>Nhóm tự phát hiện cảm biến không “thấy” vật dưới chân, nên thêm một cảm biến hướng xuống.</li></ul>
+        <ul><li>Sơ đồ khối, sơ đồ đấu nối trên Cirkit Designer.</li><li>Bản vẽ chi tiết, bảng thông số kĩ thuật.</li><li>Nhóm tự phát hiện cảm biến không “thấy” vật dưới chân, nên thêm một cảm biến hướng xuống.</li></ul>
         <div class="out">Sản phẩm: <b>sơ đồ mạch, bản vẽ, danh sách vật liệu</b></div>
       </div>
       <div class="ev"><figure><img src="assets/img/j_circuit.jpg" alt="Sơ đồ mạch trên Cirkit Designer" loading="lazy"><figcaption>Sơ đồ mạch</figcaption></figure><figure><img src="assets/img/j_3d.jpg" alt="Bản vẽ 3D móc khóa con sứa" loading="lazy"><figcaption>Bản vẽ 3D “con sứa”</figcaption></figure><figure class="wide"><img src="assets/img/hs10.jpg" alt="Học sinh thiết kế" loading="lazy" style="aspect-ratio:16/8;object-fit:cover"><figcaption>Làm việc nhóm</figcaption></figure></div>
     </div></article>
 
     <article class="step rv" id="b5" style="--c:#2f855a"><div class="dot" style="background:var(--c)">5</div><div class="body">
-      <div><span class="week">TUẦN 3</span><h3>Chế tạo &amp; thử nghiệm</h3><div class="en">Build &amp; test</div>
+      <div><span class="week">HĐ3 – 4 · 50 PHÚT</span><h3>Chế tạo &amp; thử nghiệm</h3><div class="en">Build &amp; test</div>
         <p class="q">Lắp ráp, lập trình, đo, ghi lỗi.</p>
-        <ul><li>Lắp mạch, nạp code Arduino.</li><li>Thử ở nhiều khoảng cách, ghi nhật kí lỗi.</li></ul>
+        <ul><li>Lắp mạch, lập trình theo cấu trúc tuần tự – rẽ nhánh – lặp.</li><li>Đặt vật cản ở 20, 40, 60, 80 cm; ghi tín hiệu và nhật kí lỗi.</li></ul>
         <div class="out">Sản phẩm: <b>nguyên mẫu chạy được</b></div>
         <blockquote class="quote">“Ban đầu còi không kêu… sửa code thì còi kêu nhưng không dừng lại; còi và rung kêu sai điều kiện.” Các em kiểm tra câu lệnh if, sửa code và mạch, thiết bị chạy ổn định.<cite>Nhật kí thử nghiệm, 30/12/2025 – 06/01/2026</cite></blockquote>
       </div>
@@ -414,9 +435,9 @@ footer a{color:var(--sky)}
     </div></article>
 
     <article class="step rv" id="b6" style="--c:#d64545"><div class="dot" style="background:var(--c)">6</div><div class="body">
-      <div><span class="week">TUẦN 4</span><h3>Cải tiến</h3><div class="en">Improve</div>
+      <div><span class="week">HĐ4 – 5</span><h3>Cải tiến</h3><div class="en">Improve</div>
         <p class="q">Tốt hơn sau mỗi lần thử.</p>
-        <ul><li>Tối ưu code: ngưỡng cảnh báo từ 100 cm lên 150 cm.</li><li>Hoàn thiện vỏ, trình bày tại STEM Showcase.</li><li>Đánh giá chéo giữa các nhóm bằng rubric.</li><li>Chưa đạt thì quay lại bước 4 – 5 và thử lại.</li></ul>
+        <ul><li>Gỡ lỗi, chỉnh ngưỡng cảnh báo từ 100 cm lên 150 cm.</li><li>Mỗi nhóm trình bày tối đa 5 phút tại STEM Showcase.</li><li>Đánh giá chéo giữa các nhóm bằng rubric.</li><li>Chưa đạt thì quay lại bước 4 – 5 và thử lại.</li></ul>
         <div class="out">Sản phẩm: <b>sản phẩm hoàn chỉnh, bài trình bày</b></div>
       </div>
       <div class="ev"><figure><img src="assets/img/sp6.jpg" alt="Gậy dò đường" loading="lazy"><figcaption>Gậy</figcaption></figure><figure><img src="assets/img/sp4.jpg" alt="Kính cảnh báo" loading="lazy"><figcaption>Kính</figcaption></figure><figure><img src="assets/img/sp8.jpg" alt="Mũ cảm biến" loading="lazy"><figcaption>Mũ</figcaption></figure><figure><img src="assets/img/sp0.jpg" alt="Găng tay dò vật cản" loading="lazy"><figcaption>Găng tay</figcaption></figure></div>
@@ -464,7 +485,7 @@ footer a{color:var(--sky)}
 <section class="dark" id="video"><div class="wrap">
   <span class="eyebrow">06 · Video tổng hợp</span>
   <h2>Xem học sinh <em>chạy thử thực tế</em>.</h2>
-  <p class="lead">Hơn 2 phút: 6 bước EDP, các nhóm trình bày, thử gậy dò đường ngoài hành lang, trình diễn móc khóa “con sứa”.</p>
+  <p class="lead">Khoảng 2,5 phút: 6 bước EDP, các nhóm trình bày, thử gậy dò đường ngoài hành lang, trình diễn móc khóa “con sứa”.</p>
   <div class="vid">
     <div>
       <div class="player"><video id="v" controls preload="metadata" playsinline poster="assets/img/video_poster.jpg"><source src="assets/feeltech_video.mp4" type="video/mp4">Trình duyệt không phát được video.</video></div>
@@ -591,7 +612,7 @@ function sim(ts){
 requestAnimationFrame(sim);
 
 /* video chapters */
-const v=$('v');const ch=[["Mở đầu",0],["Chu trình EDP",10.1],["Bước 1",21],["Bước 2",31.4],["Bước 3",43.5],["Bước 4",55.7],["Bước 5",72.4],["Thử gậy ngoài hành lang",85.2],["Bước 6",95.2],["Móc khóa “con sứa”",103.7],["Gậy dò đường",120.8],["Sản phẩm",137]];
+const v=$('v');const ch=[["Mở đầu",0],["Chu trình EDP",10.6],["Bước 1",24.2],["Bước 2",34.6],["Bước 3",46.8],["Bước 4",58.9],["Bước 5",75.6],["Thử gậy ngoài hành lang",88.4],["Bước 6",98.4],["Móc khóa “con sứa”",106.9],["Gậy dò đường",124],["Sản phẩm",140.2]];
 ch.forEach(([n,t])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{v.currentTime=t;v.play()};$('chap').appendChild(b)});
 
 /* lightbox */
