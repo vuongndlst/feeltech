@@ -298,6 +298,100 @@ footer a{color:var(--sky)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 span{animation:none}html{scroll-behavior:auto}}
+
+/* ---- unslop pass: quiet chrome, one accent (amber), sentence case, 4px rhythm ---- */
+:root{--navy:#0b1a30;--navy2:#0f2340;--ink:#111a27;--paper:#f5f7fa;--muted:#4b5565;--mute2:#6b7487;--line:rgba(17,26,39,.09);--ease:cubic-bezier(.22,1,.36,1)}
+.wv{width:18px;height:18px;flex:none;fill:currentColor}
+.wv path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;color:#1d5fa8;gap:8px}
+.eyebrow::before{content:none}
+.eyebrow::after{content:none}
+.dark .eyebrow{color:var(--amber)}
+h2{font-weight:600;letter-spacing:-.025em;line-height:1.1}
+h2 em,.dark h2 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:#1d5fa8}
+.dark h2 em{color:var(--amber)}
+.lead{color:var(--muted)}
+nav.solid{background:rgba(11,26,48,.92);backdrop-filter:none;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.brand{font-weight:600}
+.links a{font-weight:500;border-radius:8px;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.links a.cta{font-weight:600}
+/* hero */
+.hero{background:var(--navy);min-height:auto;padding:128px 0 80px;display:block}
+.hero .wrap{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.kick{display:flex;align-items:center;gap:8px;color:#a3b3c9;font-size:14px;font-weight:500}
+.kick .wv{color:var(--amber)}
+.hero h1{font-weight:600;letter-spacing:-.04em;margin:20px 0 16px;font-size:clamp(64px,10vw,136px)}
+.hero h1 span{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--sky);animation:none}
+.hero .sub{font-weight:500;font-size:clamp(20px,2.2vw,26px);line-height:1.35}
+.hero .sub2{font-size:17px;color:#a3b3c9;line-height:1.6}
+.btn{border-radius:10px;font-weight:600;padding:12px 20px;min-height:48px;transition:background-color .15s var(--ease),transform .15s var(--ease)}
+.btn:hover{transform:none}.btn:active{transform:scale(.98)}
+.btn.primary{box-shadow:none}.btn.primary:hover{background:#ffb83f}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.22)}.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.hstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid rgba(255,255,255,.12)}
+.hstats div{padding:20px 16px 0 0}
+.hstats div+div{padding-left:16px;border-left:1px solid rgba(255,255,255,.12)}
+.hstats dt{font-size:32px;font-weight:600;line-height:1;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.hstats div:first-child dt{color:var(--amber)}
+.hstats dd{color:#a3b3c9;font-size:13px;margin-top:8px;line-height:1.4}
+.hphoto{position:relative;margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#14263f}
+.hphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.hphoto .arcs{position:absolute;left:78%;top:25%;width:22%;fill:none;stroke:var(--amber);stroke-width:3;stroke-linecap:round;opacity:.95}
+.hphoto .arcs path:nth-child(2){opacity:.7}.hphoto .arcs path:nth-child(3){opacity:.45}
+.hphoto figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(11,26,48,.88);color:#dbe4f0;font-size:13px;padding:10px 14px;border-radius:8px}
+.hphoto figcaption b{color:#fff;font-weight:600}
+@media (max-width:900px){.hero{padding:104px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:40px}.hphoto{aspect-ratio:4/3}.hphoto .arcs{left:76%;top:18%;width:16%}.hstats{grid-template-columns:repeat(2,1fr)}.hstats div:nth-child(3){border-left:0;padding-left:0}}
+/* organisations */
+.orgs{background:#fff;padding:40px 0;border-bottom:1px solid var(--line)}
+.oglist{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.org{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.org span{height:96px;display:grid;place-items:center}
+.org img{height:96px;width:auto;max-width:200px;object-fit:contain}
+.org figcaption{font-size:13px;color:var(--muted);line-height:1.4;max-width:220px}
+.org:last-child{border-left:1px solid var(--line)}
+.authors{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);text-align:center}
+.authors b{color:var(--ink);font-weight:600}
+@media (max-width:720px){.oglist{grid-template-columns:repeat(2,1fr);row-gap:28px}.org:last-child{border-left:0}.org span{height:72px}.org img{height:72px}}
+/* sections */
+.photo,.step .body,.plan,.roles{box-shadow:none}
+.photo{border-radius:20px}
+.photo .tag{backdrop-filter:none;border-radius:8px}
+.qa div{border-radius:12px;padding:16px 20px}
+.qa b{font-size:14px;letter-spacing:0;text-transform:none;font-weight:600;color:#1d5fa8}
+.qa .sol{background:#fffaf0;border-color:#f3dfb8}.qa .sol b{color:#8a5a00}
+.node{border-radius:16px}
+.sim{border-radius:20px;box-shadow:none}
+.toggle{border-radius:10px;font-weight:500;gap:8px}
+.toggle svg{width:18px;height:18px;flex:none}
+#obstacle{box-shadow:none}
+.cycle a{border-radius:12px;transition:border-color .15s var(--ease),background-color .15s var(--ease)}
+.cycle a:hover{transform:none;box-shadow:none;border-color:var(--c)}
+.cycle .num{border-radius:8px;font-weight:600}
+.step .dot{box-shadow:none;border-radius:12px;font-weight:600}
+.step .body{border-radius:20px}
+.week{letter-spacing:0;font-weight:600;font-size:13px;border-radius:6px}
+.step h3{font-weight:600}
+.step .q{font-weight:600}
+.ev figure:hover img,.gal figure:hover img,.mosaic figure:hover img{transform:none}
+.ev figure,.gal figure,.mosaic figure{border-radius:12px}
+.gal figcaption{font-weight:600}
+.mosaic figure:nth-child(5){grid-column:span 4;grid-row:span 1}
+@media (max-width:720px){.mosaic figure:nth-child(5){grid-column:span 2}}
+.quote{font-style:normal}
+.sc{border-radius:16px}.sc::after{content:none}.sc .L{font-weight:600}
+.folder{background:var(--navy2);border-radius:20px}.folder::after{content:none}
+.lg{border-radius:12px}.lg .p{font-weight:600;font-variant-numeric:tabular-nums}
+.chap button{border-radius:8px;font-weight:500}
+.player{border-radius:20px;box-shadow:none}
+.rm .corner{text-transform:none;letter-spacing:0}
+footer h6{text-transform:none;letter-spacing:0;font-weight:600}
+footer .logos{flex-wrap:wrap;gap:12px}
+footer .logos img{height:56px;border-radius:8px;padding:6px}
+.ro b{font-weight:600}
+.rv{transform:translateY(10px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.stat .n,.tl .m{font-weight:600}
+.node small,.ro small{text-transform:none;letter-spacing:0;font-size:13px;font-weight:500}
+.node h4{font-weight:600}
 </style>
 </head>
 <body>
@@ -310,38 +404,41 @@ footer a{color:var(--sky)}
 </div></nav>
 
 <header class="hero" id="top">
-  <canvas id="sonar" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div>
-      <span class="pill">Cuộc thi “Thiết kế ứng dụng bài giảng STEM” · <b>Lần 6 · 2026</b></span>
+    <div class="htext">
+      <p class="kick"><svg class="wv" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="2"/><path d="M9 6a5 5 0 0 1 0 8M13 3a9 9 0 0 1 0 14"/></svg>Cuộc thi “Thiết kế ứng dụng bài giảng STEM” lần 6 · 2026</p>
       <h1>Feel<span>Tech</span></h1>
       <p class="sub">Học sinh khối 8 làm thiết bị cảnh báo vật cản cho người khiếm thị.</p>
       <p class="sub2">Bài học 2 tiết (90 phút). Học sinh dùng bài phản xạ âm (KHTN 7), mạch điện (KHTN 8) và lập trình (Tin học 8) để làm một thiết bị báo vật cản.</p>
       <div class="btns">
         <a class="btn primary" href="#video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Xem video 3 phút</a>
-        <a class="btn ghost" href="#thu-cam-bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="12" r="2.5"/><path d="M12 7a7 7 0 0 1 0 10M16 4a11 11 0 0 1 0 16"/></svg>Thử cảm biến</a>
+        <a class="btn ghost" href="#thu-cam-bien"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="12" r="2.5"/><path d="M12 7a7 7 0 0 1 0 10M16 4a11 11 0 0 1 0 16"/></svg>Thử cảm biến 3D</a>
       </div>
+      <dl class="hstats">
+        <div><dt data-count="310">310</dt><dd>học sinh khối 8 đã học</dd></div>
+        <div><dt>~<span data-count="80">80</span></dt><dd>nhóm, mỗi nhóm một nguyên mẫu</dd></div>
+        <div><dt>2 tiết</dt><dd>90 phút, 5 hoạt động</dd></div>
+        <div><dt>6 bước</dt><dd>thiết kế kĩ thuật, có lặp lại</dd></div>
+      </dl>
     </div>
-    <div class="stats">
-      <div class="stat rv"><div class="n" data-count="310">310</div><div class="l">học sinh khối 8 đã học</div></div>
-      <div class="stat rv"><div class="n">~<span data-count="80">80</span></div><div class="l">nhóm, mỗi nhóm một nguyên mẫu</div></div>
-      <div class="stat rv"><div class="n"><span data-count="2">2</span><small style="font-size:.45em"> tiết</small></div><div class="l">90 phút tại lớp, 5 hoạt động</div></div>
-      <div class="stat rv"><div class="n" data-count="6">6</div><div class="l">bước EDP, lặp lại tới khi đạt</div></div>
-    </div>
+    <figure class="hphoto">
+      <img src="assets/img/hs9.jpg" alt="Học sinh đeo thử kính cảnh báo vật cản do nhóm tự làm" fetchpriority="high" width="721" height="1280">
+      <svg class="arcs" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 38a26 26 0 0 1 0 44"/><path d="M40 24a46 46 0 0 1 0 72"/><path d="M60 10a66 66 0 0 1 0 100"/></svg>
+      <figcaption><b>Kính cảnh báo</b> · học sinh đeo thử nguyên mẫu của nhóm trong giờ học</figcaption>
+    </figure>
   </div>
-  <div class="scroll"><i></i>Cuộn xuống</div>
 </header>
 
-<div class="strip"><div class="wrap">
-  <div class="logos"><img src="assets/img/logo_lsts.svg" alt="Logo Trường THCS và THPT Đinh Thiện Lý"><img src="assets/img/logo_doan.png" alt="Huy hiệu Đoàn TNCS Hồ Chí Minh"></div>
-  <p>Nhóm tác giả: <b>Trần Thụy Như Hoàng · Nguyễn Đình Vương</b> · Trường THCS và THPT Đinh Thiện Lý, TP. Hồ Chí Minh</p>
-</div></div>
+<section class="orgs" aria-label="Đơn vị tổ chức và đơn vị dự thi"><div class="wrap">
+  <div class="oglist"><figure class="org"><span><img src="assets/img/logo_doan.png" alt="Logo Thành Đoàn TP. Hồ Chí Minh"></span><figcaption>Thành Đoàn TP. Hồ Chí Minh</figcaption></figure><figure class="org"><span><img src="assets/img/logo_dost.png" alt="Logo Sở Khoa học và Công nghệ TP. Hồ Chí Minh"></span><figcaption>Sở Khoa học và Công nghệ TP. Hồ Chí Minh</figcaption></figure><figure class="org"><span><img src="assets/img/logo_tst.png" alt="Logo Trung tâm Phát triển Khoa học và Công nghệ Trẻ"></span><figcaption>Trung tâm Phát triển Khoa học và Công nghệ Trẻ</figcaption></figure><figure class="org"><span><img src="assets/img/logo_lsts.svg" alt="Logo Trường THCS và THPT Đinh Thiện Lý"></span><figcaption>Trường THCS và THPT Đinh Thiện Lý</figcaption></figure></div>
+  <p class="authors">Nhóm tác giả <b>Trần Thụy Như Hoàng</b> và <b>Nguyễn Đình Vương</b>, Trường THCS và THPT Đinh Thiện Lý, TP. Hồ Chí Minh</p>
+</div></section>
 
 <section id="van-de"><div class="wrap split">
-  <div class="photo rv"><img src="assets/img/hs9.jpg" alt="Học sinh đeo thử thiết bị dạng kính" loading="lazy" style="aspect-ratio:4/5"><span class="tag">Học sinh đeo thử thiết bị dạng kính</span></div>
+  <div class="photo rv"><img src="assets/img/hs5.jpg" alt="Các nhóm thảo luận nhu cầu của người khiếm thị" loading="lazy" style="aspect-ratio:4/5;object-position:45% 50%"><span class="tag">HĐ1 · các nhóm thảo luận nhu cầu người dùng</span></div>
   <div class="rv">
     <span class="eyebrow">01 · Vấn đề thực tế</span>
-    <h2>Người khiếm thị cần biết <em>phía trước có gì</em>.</h2>
+    <h2>Người khiếm thị cần biết <em>phía trước có gì</em></h2>
     <p class="lead">Người khiếm thị khó nhận biết vật cản khi đi trên vỉa hè, hành lang, trong nhà. Tiết học mở đầu bằng nhu cầu này. Sau đó học sinh mới chọn linh kiện.</p>
     <div class="qa">
       <div><b>Ai dùng?</b>Người khiếm thị hoặc thị lực kém, đi lại hằng ngày.</div>
@@ -353,7 +450,7 @@ footer a{color:var(--sky)}
 
 <section class="dark" id="nguyen-li"><div class="wrap">
   <span class="eyebrow">02 · Nguyên lí hoạt động</span>
-  <h2>Cảm biến đo khoảng cách <em>bằng sóng siêu âm</em>.</h2>
+  <h2>Cảm biến đo khoảng cách <em>bằng sóng siêu âm</em></h2>
   <p class="lead">Thiết bị gồm 5 linh kiện có bán ở cửa hàng điện tử. Cách đo dựa trên bài phản xạ âm học sinh đã học ở KHTN 7.</p>
   <div class="flow">
     <div class="node rv"><small>ĐẦU VÀO</small><h4>Cảm biến siêu âm HC-SR04</h4><p>Phát sóng siêu âm 40 kHz và thu sóng phản xạ.</p></div>
@@ -366,9 +463,9 @@ footer a{color:var(--sky)}
   <div class="sim rv" id="thu-cam-bien">
     <div class="simhead">
       <div><h3>Thử cảm biến HC-SR04 (mô hình 3D)</h3><p>Đầu T phát sóng siêu âm (màu xanh). Sóng gặp vật cản thì dội về đầu R (màu cam).</p></div>
-      <button class="toggle" id="snd" aria-pressed="false">🔈 Bật âm thanh còi</button>
+      <button class="toggle" id="snd" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>Bật âm thanh còi</button>
     </div>
-    <div id="sim3d" hidden><canvas id="c3d" aria-label="Mô hình 3D cảm biến HC-SR04 và vật cản"></canvas><button class="toggle" id="closeup" aria-pressed="false">🔍 Cận cảnh cảm biến</button><div class="hint">Kéo khối cam hoặc thanh trượt để đổi khoảng cách · kéo nền để xoay</div></div>
+    <div id="sim3d" hidden><canvas id="c3d" aria-label="Mô hình 3D cảm biến HC-SR04 và vật cản"></canvas><button class="toggle" id="closeup" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg>Cận cảnh cảm biến</button><div class="hint">Kéo khối cam hoặc thanh trượt để đổi khoảng cách · kéo nền để xoay</div></div>
     <div id="track"><canvas id="wave"></canvas><div class="sensor" title="HC-SR04"></div><div id="obstacle" role="slider" tabindex="0" aria-label="Khoảng cách vật cản" aria-valuemin="5" aria-valuemax="200">VẬT<br>CẢN</div></div>
     <label class="rng"><span>Khoảng cách</span><input type="range" id="rng" min="5" max="200" step="1" value="120" aria-label="Khoảng cách vật cản (cm)"><span>200 cm</span></label>
     <div class="readout">
@@ -385,7 +482,7 @@ footer a{color:var(--sky)}
 
 <section id="edp" style="--c1:#2b6cb0;--c6:#d64545"><div class="wrap">
   <span class="eyebrow">03 · Quy trình thiết kế kĩ thuật</span>
-  <h2>Học sinh làm theo <em>6 bước thiết kế kĩ thuật</em>.</h2>
+  <h2>Học sinh làm theo <em>6 bước thiết kế kĩ thuật</em></h2>
   <p class="lead">Bài học có 5 hoạt động trong 2 tiết. Mỗi hoạt động ứng với một vài bước EDP, làm xong thì nhóm ghi vào nhật kí dự án. Ảnh và trích dẫn dưới đây lấy từ nhật kí của học sinh.</p>
   <div class="plan rv">
     <div class="planh"><b>Tiến trình bài học · 2 tiết (90 phút)</b><span>Theo giáo án dự thi</span></div>
@@ -418,7 +515,7 @@ footer a{color:var(--sky)}
     <article class="step rv" id="b1" style="--c:#2b6cb0"><div class="dot" style="background:var(--c)">1</div><div class="body">
       <div><span class="week">HĐ1 · 10 PHÚT</span><h3>Xác định vấn đề</h3><div class="en">Define the problem</div>
         <p class="q">Người dùng gặp khó khăn gì?</p>
-        <ul><li>Xem video, thảo luận khó khăn khi đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li><li>Phân 4 vai: nhóm trưởng, lập trình viên, kĩ thuật viên, thiết kế (<a href="#phan-vai">xem bảng</a>).</li></ul>
+        <ul><li>Xem video, thảo luận khó khăn khi đi lại của người khiếm thị.</li><li>Nêu rõ: ai dùng, gặp nguy hiểm gì, thiết bị cần làm gì.</li><li>Phân 4 vai: nhóm trưởng, lập trình viên, kĩ thuật viên, thiết kế (<a href="#phan-vai">xem bảng</a>)</li></ul>
         <div class="out">Sản phẩm: <b>bản mô tả vấn đề</b></div>
         <blockquote class="quote">“Họ dễ va chạm vì họ không thấy đường và không có ai nói cho họ biết có chướng ngại vật. Thiết bị của nhóm giúp báo động… phía trước có vật chắn.”<cite>Nhật kí nhóm 3, lớp 8A4</cite></blockquote>
       </div>
@@ -480,7 +577,7 @@ footer a{color:var(--sky)}
 
 <section style="background:#fff"><div class="wrap">
   <span class="eyebrow">04 · Tích hợp liên môn</span>
-  <h2>Kiến thức <em>các môn</em> dùng trong bài.</h2>
+  <h2>Kiến thức <em>các môn</em> dùng trong bài</h2>
   <div class="stem">
     <div class="sc rv" style="background:linear-gradient(150deg,#2b6cb0,#1a4a85)"><div class="L">S</div><h4>Khoa học</h4><p>Sóng âm, phản xạ âm (KHTN 7); mạch điện đơn giản (KHTN 8).</p></div>
     <div class="sc rv" style="background:linear-gradient(150deg,#287a7a,#1b5656)"><div class="L">T</div><h4>Công nghệ</h4><p>Arduino, lập trình điều khiển (Tin học 8), mô phỏng mạch trên Cirkit Designer.</p></div>
@@ -491,7 +588,7 @@ footer a{color:var(--sky)}
 
 <section id="san-pham"><div class="wrap">
   <span class="eyebrow">05 · Sản phẩm học sinh</span>
-  <h2>Khoảng <em>80 nguyên mẫu</em> của học sinh.</h2>
+  <h2>Khoảng <em>80 nguyên mẫu</em> của học sinh</h2>
   <p class="lead">Các nhóm dùng chung một mạch nhưng làm thành gậy, kính, găng tay, mũ, móc khóa… Bấm vào ảnh để xem lớn.</p>
   <div class="gal">
     <figure class="rv tall"><img src="assets/img/sp6.jpg" alt="Gậy dò đường" loading="lazy"><figcaption>Gậy dò đường</figcaption></figure>
@@ -517,7 +614,7 @@ footer a{color:var(--sky)}
 
 <section class="dark" id="video"><div class="wrap">
   <span class="eyebrow">06 · Video tổng hợp</span>
-  <h2>Xem học sinh <em>chạy thử thực tế</em>.</h2>
+  <h2>Xem học sinh <em>chạy thử thực tế</em></h2>
   <p class="lead">Gần 3 phút: phân vai, 6 bước EDP, nhóm 8A3 thử gậy ngoài hành lang, nhóm 8A4 giới thiệu móc khóa “con sứa”.</p>
   <div class="vid">
     <div>
@@ -530,7 +627,7 @@ footer a{color:var(--sky)}
 
 <section><div class="wrap">
   <span class="eyebrow">07 · Đánh giá</span>
-  <h2>Điểm quá trình <em>chiếm một nửa</em>.</h2>
+  <h2>Điểm quá trình <em>chiếm một nửa</em></h2>
   <div class="assess">
     <div class="donut rv"><span>Điểm<br>dự án</span></div>
     <div class="legend">
@@ -543,7 +640,7 @@ footer a{color:var(--sky)}
 
 <section style="background:#fff;padding-top:90px" id="tai-lieu"><div class="wrap">
   <span class="eyebrow">08 · Tài liệu dự án</span>
-  <h2>Hồ sơ dự án <em>để xem</em>.</h2>
+  <h2>Hồ sơ dự án <em>để xem</em></h2>
   <div class="res">
     <div class="folder rv">
       <div><h3>Thư mục tổng của dự án FeelTech</h3><p style="color:#cfe0f6;margin-top:8px">Kế hoạch bài dạy, phiếu học tập, nhật kí dự án của học sinh, rubric, video sản phẩm và hình ảnh.</p></div>
@@ -561,11 +658,11 @@ footer a{color:var(--sky)}
   <div>
     <a class="brand" href="#top">Feel<span>Tech</span></a>
     <p style="margin-top:8px;color:#cfe0f6">Bài học STEM khối 8: làm thiết bị giúp người khiếm thị tránh vật cản.</p>
-    <div class="logos"><img src="assets/img/logo_lsts.svg" alt="Trường THCS và THPT Đinh Thiện Lý"><img src="assets/img/logo_doan.png" alt="Huy hiệu Đoàn"></div>
+    <div class="logos"><img src="assets/img/logo_doan.png" alt="Logo Thành Đoàn TP. Hồ Chí Minh"><img src="assets/img/logo_dost.png" alt="Logo Sở Khoa học và Công nghệ TP. Hồ Chí Minh"><img src="assets/img/logo_tst.png" alt="Logo Trung tâm Phát triển Khoa học và Công nghệ Trẻ"><img src="assets/img/logo_lsts.svg" alt="Logo Trường THCS và THPT Đinh Thiện Lý"></div>
   </div>
   <div>
     <h6>Nhóm tác giả</h6><p>Trần Thụy Như Hoàng · Nguyễn Đình Vương</p><p>Trường THCS và THPT Đinh Thiện Lý · <a href="https://lsts.edu.vn" target="_blank" rel="noopener">lsts.edu.vn</a></p>
-    <h6 style="margin-top:16px">Cuộc thi</h6><p>“Thiết kế ứng dụng bài giảng STEM” lần thứ 6, năm 2026<br>Sở Khoa học và Công nghệ – Thành Đoàn TP. Hồ Chí Minh</p>
+    <h6 style="margin-top:16px">Cuộc thi</h6><p>“Thiết kế ứng dụng bài giảng STEM” lần thứ 6, năm 2026<br>Thành Đoàn – Sở Khoa học và Công nghệ TP. Hồ Chí Minh</p>
   </div>
   <p class="credit">Nhạc nền video: “Inspired” – Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 License. Ảnh và video: học sinh khối 8, Trường THCS và THPT Đinh Thiện Lý, năm học 2025 – 2026.</p>
 </div></footer>
@@ -579,29 +676,12 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*50+'ms';io.observe(el)});
 /* counters */
 const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.count;co.unobserve(el);if(reduce)return;let s=null;const step=ts=>{s=s||ts;const p=Math.min(1,(ts-s)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
 document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
 
-/* hero sonar */
-const cv=document.getElementById('sonar'),cx=cv.getContext('2d');let W,H,dpr;
-const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};size();addEventListener('resize',size);
-const rings=[];let last=0;const dots=Array.from({length:7},(_,i)=>({a:-.9+i*.3+Math.random()*.15,r:.25+Math.random()*.55,hit:0}));
-function hero(ts){
-  cx.clearRect(0,0,W,H);
-  const ox=W>900?W*.78:W*.5,oy=W>900?H*.48:H*.82,R=Math.hypot(W,H)*.75;
-  if(ts-last>1100){rings.push({t:ts});last=ts}
-  while(rings.length&&ts-rings[0].t>5200)rings.shift();
-  for(const g of rings){const p=(ts-g.t)/5200,r=p*R;cx.beginPath();cx.arc(ox,oy,r,0,Math.PI*2);cx.strokeStyle=`rgba(124,196,255,${.35*(1-p)})`;cx.lineWidth=2;cx.stroke();
-    for(const d of dots){const dr=d.r*R*.55;if(Math.abs(r-dr)<6)d.hit=ts}}
-  for(const d of dots){const dr=d.r*R*.55,x=ox+Math.cos(d.a+Math.PI)*dr,y=oy+Math.sin(d.a+Math.PI)*dr*.8,k=Math.max(0,1-(ts-d.hit)/1400);
-    cx.beginPath();cx.arc(x,y,3+6*k,0,Math.PI*2);cx.fillStyle=`rgba(245,165,36,${.25+.75*k})`;cx.fill();
-    if(k>0){cx.beginPath();cx.arc(x,y,10+30*(1-k),0,Math.PI*2);cx.strokeStyle=`rgba(245,165,36,${.5*k})`;cx.lineWidth=1.5;cx.stroke()}}
-  cx.beginPath();cx.arc(ox,oy,10,0,Math.PI*2);cx.fillStyle='#7cc4ff';cx.fill();
-  cx.beginPath();cx.arc(ox,oy,22,0,Math.PI*2);cx.strokeStyle='rgba(124,196,255,.5)';cx.lineWidth=2;cx.stroke();
-  if(!reduce)requestAnimationFrame(hero)}
-requestAnimationFrame(hero);
+const dpr=Math.min(2,devicePixelRatio||1);
 
 /* sensor sim */
 const track=document.getElementById('track'),ob=document.getElementById('obstacle'),wc=document.getElementById('wave'),wx=wc.getContext('2d');
@@ -623,7 +703,7 @@ track.addEventListener('pointerdown',e=>{if(e.target===track||e.target===wc){set
 ob.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowDown'){dist=Math.max(MIN,dist-5);place();e.preventDefault()}if(e.key==='ArrowRight'||e.key==='ArrowUp'){dist=Math.min(MAX,dist+5);place();e.preventDefault()}});
 addEventListener('resize',place);place();
 function ensureAudio(){if(!audio&&soundOn){try{audio=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}}
-$('snd').addEventListener('click',e=>{soundOn=!soundOn;e.currentTarget.setAttribute('aria-pressed',soundOn);e.currentTarget.textContent=soundOn?'🔊 Tắt âm thanh còi':'🔈 Bật âm thanh còi';ensureAudio();if(audio&&audio.state==='suspended')audio.resume()});
+$('snd').addEventListener('click',e=>{soundOn=!soundOn;e.currentTarget.setAttribute('aria-pressed',soundOn);e.currentTarget.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>'+(soundOn?'Tắt âm thanh còi':'Bật âm thanh còi');ensureAudio();if(audio&&audio.state==='suspended')audio.resume()});
 function beep(len){if(!(soundOn&&audio))return;const o=audio.createOscillator(),g=audio.createGain();o.type='square';o.frequency.value=2300;g.gain.value=.04;o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+len/1000)}
 let simVisible=false;new IntersectionObserver(es=>{simVisible=es[0].isIntersecting},{threshold:0}).observe($('thu-cam-bien'));
 let lastP=0;
@@ -728,7 +808,7 @@ function init(){
   const cur={t:views.wide.t.clone(),r:92,az:.38,el:.3},goal={t:views.wide.t.clone(),r:92,az:.38,el:.3};
   let mode='wide';
   $('closeup').addEventListener('click',e=>{mode=mode==='wide'?'close':'wide';const v=views[mode];goal.t.copy(v.t);Object.assign(goal,{r:v.r,az:v.az,el:v.el});
-    e.currentTarget.textContent=mode==='wide'?'🔍 Cận cảnh cảm biến':'↩ Xem toàn cảnh';e.currentTarget.setAttribute('aria-pressed',mode==='close')});
+    e.currentTarget.innerHTML=mode==='wide'?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg>Cận cảnh cảm biến':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>Xem toàn cảnh';e.currentTarget.setAttribute('aria-pressed',mode==='close')});
   function setCam(){const c=Math.cos(cur.el);cam.position.set(cur.t.x+cur.r*Math.sin(cur.az)*c+cur.r*.0,cur.t.y+cur.r*Math.sin(cur.el),cur.t.z+cur.r*Math.cos(cur.az)*c);cam.lookAt(cur.t)}
   /* ---------- interaction ---------- */
   const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),-(GY+8)),hit=new THREE.Vector3();
